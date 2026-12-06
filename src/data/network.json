@@ -1,0 +1,403 @@
+{
+  "hubName": "KinFinds",
+  "hubUrl": "https://kinfinds.com",
+  "shopName": "KinFinds Press",
+  "shopUrl": "https://shop.kinfinds.com",
+  "niches": [
+    {
+      "slug": "pet-cat-care",
+      "shortName": "Cats",
+      "emoji": "🐾",
+      "brandName": "PurrFect Home Finds",
+      "category": "Cat Care & Pet Essentials",
+      "url": "https://cats.kinfinds.com",
+      "pinterestHandle": "@purrfecthomefinds",
+      "pinterestUrl": "https://www.pinterest.com/purrfecthomefinds/",
+      "pinterestVerify": "01a4f27386572b258f3b65b0efa1b229",
+      "productCount": 53,
+      "guideCount": 12,
+      "problemQuestion": "Litter odor or messy cat corner?",
+      "audiencePlural": "Cat Parents",
+      "heroHeadline": "A fresher home & happier indoor cat—without the guesswork.",
+      "guidesSubtitle": "Practical indoor cat care guides—stainless steel litter setups, quiet hydration fountains, odor control, and stress-free grooming habits.",
+      "buyingGuidePoints": [
+        {
+          "title": "1. Ditch Porous Plastic for Easy-Clean Stainless Steel",
+          "body": "Plastic litter pans trap scratches and ammonia smells within months. Non-porous stainless steel litter boxes paired with low-dust clumping litter wipe clean in seconds and cut lingering room odors."
+        },
+        {
+          "title": "2. Encourage Daily Hydration & Stress-Free Grooming",
+          "body": "Indoor cats naturally ignore stagnant water bowls. Whisper-quiet stainless steel fountains boost daily water intake, while gentle brushes and moisture-rich treats keep coats and teeth healthy."
+        }
+      ],
+      "aboutParagraph": "PurrFect Home Finds is an independent indoor cat care resource built for apartment and multi-cat households. We focus on solving daily cat-parent headaches—lingering litter box smells, scattered tracking, low water intake, and shedding.",
+      "materialsNote": "food-grade 304 stainless steel, BPA-free fountains, low-dust litter, and cat-safe grooming tools",
+      "disclaimerNote": "Our guides are for general informational purposes only and are not a substitute for professional veterinary advice. Always consult a licensed veterinarian for your pet's health or dietary needs.",
+      "theme": {
+        "accent": "#C84B31",
+        "accentHover": "#A83B24",
+        "softBg": "#FFF1EC",
+        "softBorder": "#F5D0C5",
+        "softText": "#8F2D19",
+        "pageBg": "#FCF8F5"
+      },
+      "ebook": {
+        "title": "A Happier Cat, a Fresher Home",
+        "priceLabel": "$4.99",
+        "gumroadUrl": "https://shop.kinfinds.com/l/a-happier-cat-a-fresher-home"
+      }
+    },
+    {
+      "slug": "kitchen-organization",
+      "shortName": "Kitchen",
+      "emoji": "🌿",
+      "brandName": "TidyNest Kitchen Finds",
+      "category": "Kitchen & Pantry Organization",
+      "url": "https://kitchen.kinfinds.com",
+      "pinterestHandle": "@tidynestkitchenfinds",
+      "pinterestUrl": "https://www.pinterest.com/tidynestkitchenfinds/",
+      "pinterestVerify": "2eace0b0f5b75a28368e7653805528f7",
+      "productCount": 56,
+      "guideCount": 6,
+      "problemQuestion": "Crowded pantry or under-sink chaos?",
+      "audiencePlural": "Home Cooks",
+      "heroHeadline": "Clear counters & first-glance pantries made for real cooking.",
+      "guidesSubtitle": "Space-saving kitchen and pantry guides—airtight dry-goods systems, L-shaped under-sink pull-outs, spice turntables, and bamboo drawer zones.",
+      "buyingGuidePoints": [
+        {
+          "title": "1. Reclaim Vertical Cabinet & Under-Sink Space",
+          "body": "Deep cabinets and plumbing pipes waste half your storage height. L-shaped sliding under-sink caddies, stackable clear bins, and smooth 360° turntables bring back-row bottles right to your fingertips."
+        },
+        {
+          "title": "2. Seal Staples Tight & Keep Prep Counters Open",
+          "body": "Airtight silicone-gasket Tritan and borosilicate glass containers lock out pantry humidity, while expandable bamboo drawer dividers and over-sink roll-up racks keep prep surfaces clutter-free."
+        }
+      ],
+      "aboutParagraph": "TidyNest Kitchen Finds is an independent kitchen and pantry organization resource built for busy home cooks and compact apartments. We tackle everyday storage bottlenecks—crowded prep counters, deep pantry shelves, and cluttered drawers.",
+      "materialsNote": "BPA-free crystal-clear Tritan, borosilicate glass, rust-resistant coated steel, and natural Moso bamboo",
+      "disclaimerNote": "Our guides are for general informational purposes only. Always measure your interior cabinet width, shelf height, and under-sink pipe clearance before ordering organizers.",
+      "theme": {
+        "accent": "#2F6B4F",
+        "accentHover": "#24543D",
+        "softBg": "#ECF6F0",
+        "softBorder": "#C5E2D1",
+        "softText": "#1E4A35",
+        "pageBg": "#F7FAF7"
+      },
+      "ebook": {
+        "title": "The Calm Kitchen",
+        "priceLabel": "$4.99",
+        "gumroadUrl": "https://shop.kinfinds.com/l/the-calm-kitchen"
+      }
+    },
+    {
+      "slug": "desk-organization",
+      "shortName": "Desk",
+      "emoji": "✨",
+      "brandName": "CalmDesk Studio Finds",
+      "category": "Home Office & Desk Organization",
+      "url": "https://desk.kinfinds.com",
+      "pinterestHandle": "@calmdeskfinds",
+      "pinterestUrl": "https://www.pinterest.com/calmdeskfinds/",
+      "pinterestVerify": "727ca21e8b89fd9aa66e2e09ceb562a0",
+      "productCount": 54,
+      "guideCount": 9,
+      "problemQuestion": "Tangled cables or cramped desk?",
+      "audiencePlural": "Remote Workers & Creators",
+      "heroHeadline": "Clear the cable chaos & build a calmer desk in 15 minutes.",
+      "guidesSubtitle": "Clutter-busting workspace guides—eye-level monitor risers, no-drill under-desk cable trays, clamp-on drawers, felt desk mats, and vertical laptop stands.",
+      "buyingGuidePoints": [
+        {
+          "title": "1. Lift Screens to Eye Level & Reclaim Desk Depth",
+          "body": "Hunching over a low laptop or bulky monitor base strains your neck and eats up prime tabletop space. A solid wood or steel monitor riser lifts screens to ergonomic height while creating instant parking underneath for keyboards and notebooks."
+        },
+        {
+          "title": "2. Route Power Strips Off the Floor—Zero Drilling Required",
+          "body": "Dangling cords ruin focus and collect dust. Heavy-duty C-clamp under-desk cable trays hold bulky surge protectors and power bricks cleanly out of sight without putting a single screw into standing or rental desks."
+        }
+      ],
+      "aboutParagraph": "CalmDesk Studio Finds is an independent workspace and home office curation resource built for remote workers, creators, and students. We solve everyday desk frustrations—tangled charging cords, neck strain, cramped tabletops, and missing drawer space.",
+      "materialsNote": "anodized aircraft aluminum, powder-coated steel C-clamps, natural walnut/bamboo, and thick wool felt",
+      "disclaimerNote": "Our guides are for general informational purposes only. Always measure your desktop lip thickness, monitor weight, and under-desk frame clearance before ordering clamp-on organizers.",
+      "theme": {
+        "accent": "#1F5E6B",
+        "accentHover": "#174852",
+        "softBg": "#EBF4F6",
+        "softBorder": "#C3DCE2",
+        "softText": "#15424C",
+        "pageBg": "#F6F9FA"
+      },
+      "ebook": {
+        "title": "The 15-Minute CalmDesk Reset",
+        "priceLabel": "$4.99",
+        "gumroadUrl": "https://shop.kinfinds.com/l/the-15-minute-calmdesk-reset"
+      }
+    },
+    {
+      "slug": "closet-organization",
+      "shortName": "Closet",
+      "emoji": "🧥",
+      "brandName": "NeatCloset Finds",
+      "category": "NeatCloset Finds",
+      "url": "https://closet.kinfinds.com",
+      "pinterestHandle": "@neatclosetfinds",
+      "pinterestUrl": "https://www.pinterest.com/neatclosetfinds/",
+      "pinterestVerify": "",
+      "productCount": 60,
+      "guideCount": 3,
+      "problemQuestion": "Overflowing closet or crumpled bags?",
+      "audiencePlural": "Wardrobe Organizers",
+      "heroHeadline": "Double your closet space & see every outfit in 15 minutes.",
+      "guidesSubtitle": "Practical wardrobe guides—slim non-slip velvet hangers, clear under-bed bins, acrylic purse dividers, and hanging shelf systems.",
+      "buyingGuidePoints": [
+        {
+          "title": "1. Switch to Uniform Slim Hangers First",
+          "body": "Mismatched plastic and wooden hangers waste up to 40% of rod width. Ultra-thin non-slip velvet hangers instantly free rod space and keep silk and knitwear from sliding."
+        },
+        {
+          "title": "2. Zone Upper Shelves & Under-Bed Dead Space",
+          "body": "Acrylic shelf dividers keep folded sweaters and handbags upright, while clear-window under-bed bags store off-season coats dust-free."
+        }
+      ],
+      "aboutParagraph": "NeatCloset Finds is an independent wardrobe and closet organization resource built for small closets and busy mornings. We solve everyday storage headaches—crowded rods, slumped handbags, and buried seasonal clothes.",
+      "materialsNote": "flocked non-slip velvet, crystal-clear acrylic dividers, breathable linen-blend fabric, and reinforced steel hooks",
+      "disclaimerNote": "Our guides are for general informational purposes only. Always measure closet rod depth, shelf height, and under-bed clearance before ordering organizers.",
+      "theme": {
+        "accent": "#6B4E71",
+        "accentHover": "#543C59",
+        "softBg": "#F5EFF7",
+        "softBorder": "#DECFE3",
+        "softText": "#4B3352",
+        "pageBg": "#FAF8FB"
+      }
+    },
+    {
+      "slug": "bathroom-organization",
+      "shortName": "Bath",
+      "emoji": "🫧",
+      "brandName": "FreshVanity Finds",
+      "category": "FreshVanity Finds",
+      "url": "https://bath.kinfinds.com",
+      "pinterestHandle": "@freshvanityfinds",
+      "pinterestUrl": "https://www.pinterest.com/freshvanityfinds/",
+      "pinterestVerify": "",
+      "productCount": 60,
+      "guideCount": 3,
+      "problemQuestion": "Cluttered vanity or messy shower corner?",
+      "audiencePlural": "Bathroom Organizers",
+      "heroHeadline": "Spa-calm counters & drip-free shower storage without drilling.",
+      "guidesSubtitle": "Space-saving bathroom guides—2-tier under-sink pull-outs, clear vanity drawers, rustproof adhesive shower caddies, and hair tool holders.",
+      "buyingGuidePoints": [
+        {
+          "title": "1. Go Vertical Under the Sink & Inside Cabinets",
+          "body": "L-shaped sliding under-sink organizers route cleanly around plumbing pipes so tall bottles and spare toiletries stay reachable."
+        },
+        {
+          "title": "2. Keep Counters Clear With Stackable Acrylic & Wall Mounts",
+          "body": "Clear stackable drawers corral daily skincare, while rustproof adhesive shower caddies and heat-safe hair tool holders free up tight vanity tops."
+        }
+      ],
+      "aboutParagraph": "FreshVanity Finds is an independent bathroom and vanity organization resource built for compact bathrooms and shared vanities. We solve damp clutter, cramped under-sink cabinets, and tangled hair tools.",
+      "materialsNote": "rustproof SUS304 stainless steel, shatter-resistant clear acrylic, waterproof adhesives, and heat-safe silicone",
+      "disclaimerNote": "Our guides are for general informational purposes only. Clean and dry tile or glass surfaces thoroughly before installing adhesive caddies.",
+      "theme": {
+        "accent": "#2C6E7F",
+        "accentHover": "#215563",
+        "softBg": "#ECF5F7",
+        "softBorder": "#C2DEE5",
+        "softText": "#1B4C59",
+        "pageBg": "#F6FAFB"
+      }
+    },
+    {
+      "slug": "cozy-bedroom",
+      "shortName": "Bedroom",
+      "emoji": "🛏️",
+      "brandName": "SoftNest Bedroom Finds",
+      "category": "SoftNest Bedroom Finds",
+      "url": "https://bedroom.kinfinds.com",
+      "pinterestHandle": "@softnestbedroom",
+      "pinterestUrl": "https://www.pinterest.com/softnestbedroom/",
+      "pinterestVerify": "",
+      "productCount": 60,
+      "guideCount": 3,
+      "problemQuestion": "Restless nights or cluttered nightstand?",
+      "audiencePlural": "Sleep & Cozy Space Lovers",
+      "heroHeadline": "Turn any bedroom into a warm, screen-free sleep sanctuary.",
+      "guidesSubtitle": "Cozy bedroom guides—warm dimmable bedside lighting, breathable washed linen bedding, felt bedside caddies, and soft ambiance layers.",
+      "buyingGuidePoints": [
+        {
+          "title": "1. Replace Harsh Overhead Bulbs With Warm Layered Glow",
+          "body": "Warm 2700K amber glass lamps and dimmable accent lighting cue your brain to wind down far better than bright ceiling fixtures."
+        },
+        {
+          "title": "2. Clear Your Nightstand to Just Essentials",
+          "body": "A felt bedside pocket caddy tucks away books, glasses, and charging cords so your nightstand stays calm and clutter-free."
+        }
+      ],
+      "aboutParagraph": "SoftNest Bedroom Finds is an independent cozy bedroom and sleep-setup resource built for renters and homebodies. We focus on warm lighting, breathable textures, and clutter-free bedside routines.",
+      "materialsNote": "breathable stone-washed linen, warm 2700K LEDs, hand-blown amber glass, and soft merino-blend felt",
+      "disclaimerNote": "Our guides are for general informational purposes only and do not constitute medical sleep advice.",
+      "theme": {
+        "accent": "#9C5B4B",
+        "accentHover": "#7D473A",
+        "softBg": "#FBF1EE",
+        "softBorder": "#EBD0C8",
+        "softText": "#6E3B2F",
+        "pageBg": "#FCF9F7"
+      }
+    },
+    {
+      "slug": "coffee-tea-station",
+      "shortName": "Coffee",
+      "emoji": "☕",
+      "brandName": "BrewCorner Finds",
+      "category": "BrewCorner Finds",
+      "url": "https://coffee.kinfinds.com",
+      "pinterestHandle": "@brewcornerfinds",
+      "pinterestUrl": "https://www.pinterest.com/brewcornerfinds/",
+      "pinterestVerify": "",
+      "productCount": 60,
+      "guideCount": 3,
+      "problemQuestion": "Scattered mugs, pods & syrup bottles?",
+      "audiencePlural": "Home Baristas",
+      "heroHeadline": "Build a cafe-worthy coffee & tea corner on one tiny counter.",
+      "guidesSubtitle": "Home coffee bar guides—tiered wood syrup racks, glass pump dispensers, handheld milk frothers, and bamboo tea chest organizers.",
+      "buyingGuidePoints": [
+        {
+          "title": "1. Tier Your Syrups & Pods on a Single Wood Stand",
+          "body": "A 2-tier countertop rack turns scattered bottles, spoons, and pods into one compact, grab-and-go morning station."
+        },
+        {
+          "title": "2. Upgrade Daily Rituals With Glass Pumps & Quick Frothers",
+          "body": "Uniform glass syrup dispensers cut sticky drips, while a rechargeable handheld frother whips cafe foam in 15 seconds."
+        }
+      ],
+      "aboutParagraph": "BrewCorner Finds is an independent home coffee bar and tea station resource built for daily espresso, matcha, and tea drinkers. We help you turn 18 inches of counter space into a calm morning ritual.",
+      "materialsNote": "solid acacia and bamboo wood, thick borosilicate glass pumps, food-grade stainless steel, and matte ceramic",
+      "disclaimerNote": "Our guides are for general informational purposes only. Always check counter depth and under-cabinet clearance before sizing tiered coffee racks.",
+      "theme": {
+        "accent": "#7C4D33",
+        "accentHover": "#613A25",
+        "softBg": "#F8F0EB",
+        "softBorder": "#E5CEBE",
+        "softText": "#57331E",
+        "pageBg": "#FBF8F5"
+      }
+    },
+    {
+      "slug": "dog-care",
+      "shortName": "Dogs",
+      "emoji": "🐶",
+      "brandName": "HappyPaws Home Finds",
+      "category": "HappyPaws Home Finds",
+      "url": "https://dogs.kinfinds.com",
+      "pinterestHandle": "@happypawshomefinds",
+      "pinterestUrl": "https://www.pinterest.com/happypawshomefinds/",
+      "pinterestVerify": "",
+      "productCount": 60,
+      "guideCount": 3,
+      "problemQuestion": "Muddy paws, fast eaters & scattered toys?",
+      "audiencePlural": "Dog Parents",
+      "heroHeadline": "Cleaner floors, calmer mealtimes & happier dogs at home.",
+      "guidesSubtitle": "Practical dog-home guides—washable orthopedic beds, slow-feeder bowls, silicone paw washers, and low-profile felt toy baskets.",
+      "buyingGuidePoints": [
+        {
+          "title": "1. Washable Covers & Silicone Mats Save Your Floors",
+          "body": "Removable waterproof-lined bed covers and quick-rinse paw cups stop muddy walks from reaching your sofa and rugs."
+        },
+        {
+          "title": "2. Slow Down Fast Eaters & Corral Toy Clutter",
+          "body": "Non-slip puzzle bowls support healthier digestion, while soft open-front felt bins let dogs grab toys without scratching hardwood."
+        }
+      ],
+      "aboutParagraph": "HappyPaws Home Finds is an independent dog-care home curation resource built for apartment and house dog parents. We focus on washable, floor-friendly gear that blends cleanly into living spaces.",
+      "materialsNote": "CertiPUR-US memory foam, machine-washable covers, BPA-free food-grade silicone, and pet-safe wool felt",
+      "disclaimerNote": "Our guides are for general informational purposes only and are not a substitute for veterinary advice.",
+      "theme": {
+        "accent": "#B86B2B",
+        "accentHover": "#94541F",
+        "softBg": "#FDF3E9",
+        "softBorder": "#F0D5BA",
+        "softText": "#7A4315",
+        "pageBg": "#FCF9F4"
+      }
+    },
+    {
+      "slug": "small-apartment",
+      "shortName": "Apartment",
+      "emoji": "🪴",
+      "brandName": "TinyNest Living Finds",
+      "category": "TinyNest Living Finds",
+      "url": "https://apartment.kinfinds.com",
+      "pinterestHandle": "@tinynestfinds",
+      "pinterestUrl": "https://www.pinterest.com/tinynestfinds/",
+      "pinterestVerify": "",
+      "productCount": 60,
+      "guideCount": 3,
+      "problemQuestion": "Zero closets & tight rental corners?",
+      "audiencePlural": "Renters & Small-Space Dwellers",
+      "heroHeadline": "Smart renter-friendly storage for tiny apartments—zero holes.",
+      "guidesSubtitle": "Small-apartment guides—slim 5-inch rolling gap carts, over-the-door pockets, foldable drying racks, and under-sofa bins.",
+      "buyingGuidePoints": [
+        {
+          "title": "1. Claim 6-Inch Gaps Between Appliances & Furniture",
+          "body": "Slim rolling utility carts slide right beside fridges, washers, or desks to add three full shelves of storage with zero footprint."
+        },
+        {
+          "title": "2. Use Door Backs & Under-Sofa Clearance Deposit-Free",
+          "body": "Heavy-duty over-the-door organizers and low-profile lidded bins add closet-level capacity without a single drill hole."
+        }
+      ],
+      "aboutParagraph": "TinyNest Living Finds is an independent small-apartment and renter-friendly storage resource. We focus on zero-drill, foldable, and slim-profile organizers that move with you.",
+      "materialsNote": "powder-coated slim steel frames, heavy-duty non-woven pockets, smooth locking casters, and collapsible aluminum",
+      "disclaimerNote": "Our guides are for general informational purposes only. Measure door thickness, gap width, and under-sofa height before ordering.",
+      "theme": {
+        "accent": "#3F6A58",
+        "accentHover": "#2F5243",
+        "softBg": "#EEF5F1",
+        "softBorder": "#C8DED3",
+        "softText": "#284A3C",
+        "pageBg": "#F7FAF8"
+      }
+    },
+    {
+      "slug": "laundry-cleaning",
+      "shortName": "Laundry",
+      "emoji": "🧺",
+      "brandName": "FreshLaundry Finds",
+      "category": "FreshLaundry Finds",
+      "url": "https://laundry.kinfinds.com",
+      "pinterestHandle": "@freshlaundryfinds",
+      "pinterestUrl": "https://www.pinterest.com/freshlaundryfinds/",
+      "pinterestVerify": "",
+      "productCount": 60,
+      "guideCount": 3,
+      "problemQuestion": "Overflowing hampers & endless scrubbing?",
+      "audiencePlural": "Home Organizers",
+      "heroHeadline": "Faster laundry days & effortless deep cleans—no clutter.",
+      "guidesSubtitle": "Laundry & cleaning guides—2-section collapsible hampers, magnetic washer lint bins, cordless electric spin scrubbers, and glass detergent dispensers.",
+      "buyingGuidePoints": [
+        {
+          "title": "1. Pre-Sort Laundry & Stick Bins to the Washer Side",
+          "body": "Dual-compartment hampers cut sorting time in half, while magnetic lint bins keep dryer sheets and fuzz off the floor."
+        },
+        {
+          "title": "2. Let Cordless Tools Handle Tile & Grout",
+          "body": "A rechargeable spin scrubber with interchangeable brush heads cuts bathroom and kitchen scrubbing effort dramatically."
+        }
+      ],
+      "aboutParagraph": "FreshLaundry Finds is an independent laundry room and smart-cleaning resource built for busy households. We focus on space-saving hampers, refillable dispensers, and time-saving cleaning tools.",
+      "materialsNote": "thick waterproof Oxford fabric, strong neodymium magnets, lead-free glass jars, and high-torque cordless motors",
+      "disclaimerNote": "Our guides are for general informational purposes only. Always test cleaning tools on an inconspicuous surface first.",
+      "theme": {
+        "accent": "#3B6287",
+        "accentHover": "#2D4D6B",
+        "softBg": "#EEF4FA",
+        "softBorder": "#C5D8EB",
+        "softText": "#244361",
+        "pageBg": "#F7FAFC"
+      }
+    }
+  ]
+}
