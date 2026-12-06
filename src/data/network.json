@@ -398,6 +398,82 @@
         "softText": "#244361",
         "pageBg": "#F7FAFC"
       }
+    },
+    {
+      "slug": "outdoor-camping",
+      "shortName": "Camping",
+      "emoji": "⛺",
+      "brandName": "TrailNest Camp Finds",
+      "category": "Outdoor Camping & Weekend Trail Gear",
+      "url": "https://camping.kinfinds.com",
+      "pinterestHandle": "@trailnestfinds",
+      "pinterestUrl": "https://www.pinterest.com/trailnestfinds/",
+      "pinterestVerify": "",
+      "productCount": 45,
+      "guideCount": 3,
+      "problemQuestion": "Bulky gear or dim campsite nights?",
+      "audiencePlural": "Weekend Campers",
+      "heroHeadline": "Pack lighter, light up camp & cook hot trail meals fast.",
+      "guidesSubtitle": "Practical camping gear guides—solar & USB-C camp lanterns, 2-lb ultralight folding chairs, and compact nesting cookware sets.",
+      "buyingGuidePoints": [
+        {
+          "title": "1. Go Rechargeable & Compact on Camp Lighting",
+          "body": "USB-C + solar collapsible lanterns pack flat, last all weekend, and double as emergency power banks."
+        },
+        {
+          "title": "2. Cut Trunk Bulk With Shock-Cord Chairs & Nesting Cookware",
+          "body": "2-lb aircraft-aluminum chairs and nesting anodized pots free up massive cooler and tent space."
+        }
+      ],
+      "aboutParagraph": "TrailNest Camp Finds is an independent outdoor camping and weekend trail gear resource built for car campers and backpackers.",
+      "materialsNote": "7075 aircraft aluminum, hard-anodized cookware, IPX4+ weatherproof housings, and 304 stainless steel",
+      "disclaimerNote": "Our guides are for general informational purposes only. Always check weather ratings and stove fuel safety guidelines before trips.",
+      "theme": {
+        "accent": "#3D5A45",
+        "accentHover": "#2E4635",
+        "softBg": "#EDF3EE",
+        "softBorder": "#C5D8CA",
+        "softText": "#28402F",
+        "pageBg": "#F7FAF7"
+      }
+    },
+    {
+      "slug": "meal-prep-lunchbox",
+      "shortName": "Meal Prep",
+      "emoji": "🥗",
+      "brandName": "FreshPrep Kitchen Finds",
+      "category": "Meal Prep & Lunchbox Essentials",
+      "url": "https://mealprep.kinfinds.com",
+      "pinterestHandle": "@freshprepfinds",
+      "pinterestUrl": "https://www.pinterest.com/freshprepfinds/",
+      "pinterestVerify": "",
+      "productCount": 48,
+      "guideCount": 3,
+      "problemQuestion": "Soggy lunches or stained plastic tubs?",
+      "audiencePlural": "Busy Meal Preppers",
+      "heroHeadline": "Pack crisp, leakproof lunches & fridge-ready meals in minutes.",
+      "guidesSubtitle": "Meal prep & lunchbox guides—borosilicate glass containers, leakproof bento boxes, and vacuum-insulated soup jars.",
+      "buyingGuidePoints": [
+        {
+          "title": "1. Standardize on Borosilicate Glass Bases",
+          "body": "Uniform glass meal prep containers stack neatly in the fridge and go straight from freezer to oven without staining."
+        },
+        {
+          "title": "2. Separate Sauces & Pre-Heat Food Jars",
+          "body": "Silicone-sealed bento bays keep salads crisp, while pre-heated stainless thermoses keep soups hot till noon."
+        }
+      ],
+      "aboutParagraph": "FreshPrep Kitchen Finds is an independent meal prep and lunchbox curation resource built for busy workdays and healthy weekly routines.",
+      "materialsNote": "borosilicate oven-safe glass, BPA-free locking lids, 18/8 vacuum-insulated stainless steel, and food-grade silicone",
+      "disclaimerNote": "Our guides are for general informational purposes only. Always follow manufacturer microwave and dishwasher lid care instructions.",
+      "theme": {
+        "accent": "#5D6D37",
+        "accentHover": "#485529",
+        "softBg": "#F3F6EC",
+        "softBorder": "#D4DEC0",
+        "softText": "#3F4C22",
+        "pageBg": "#F9FAF6"
+      }
     }
   ]
 }

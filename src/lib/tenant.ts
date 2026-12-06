@@ -17,6 +17,8 @@ const HOST_TO_SLUG: Record<string, string> = {
   "dogs.kinfinds.com": "dog-care",
   "apartment.kinfinds.com": "small-apartment",
   "laundry.kinfinds.com": "laundry-cleaning",
+  "camping.kinfinds.com": "outdoor-camping",
+  "mealprep.kinfinds.com": "meal-prep-lunchbox",
 };
 
 const DEFAULT_SLUG = "closet-organization";
