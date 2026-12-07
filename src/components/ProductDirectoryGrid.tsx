@@ -98,7 +98,7 @@ export default function ProductDirectoryGrid({
           </span>
         </div>
 
-        <div className="flex gap-1.5 overflow-x-auto pb-0.5 no-scrollbar">
+        <div className="flex gap-1.5 overflow-x-auto pb-0.5 no-scrollbar sm:flex-wrap sm:overflow-visible sm:pb-0">
           {categories.map((cat) => {
             const isActive = activeCategory === cat;
             return (
