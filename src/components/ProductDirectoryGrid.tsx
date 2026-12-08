@@ -172,9 +172,10 @@ export default function ProductDirectoryGrid({
                 )}
 
                 <img
-                  src={imgSrc}
+                  src={imgSrc.replace("._AC_SL1000_.", "._AC_SL500_.")}
                   alt={altText}
                   loading="lazy"
+                  decoding="async"
                   className={
                     showRoom
                       ? "w-full h-full object-cover group-hover:scale-105 transition duration-300"
