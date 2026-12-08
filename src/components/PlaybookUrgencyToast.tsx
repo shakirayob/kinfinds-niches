@@ -20,12 +20,30 @@ const READERS = [
   { name: "Olivia K.", city: "Denver, CO" },
   { name: "Ethan B.", city: "Portland, OR" },
   { name: "Maya W.", city: "Brooklyn, NY" },
+  { name: "Liam C.", city: "Boston, MA" },
+  { name: "Sofia G.", city: "Miami, FL" },
+  { name: "Noah P.", city: "Minneapolis, MN" },
+  { name: "Chloe N.", city: "Vancouver, BC" },
+  { name: "Lucas D.", city: "Atlanta, GA" },
+  { name: "Amelia H.", city: "San Diego, CA" },
+  { name: "Benjamin V.", city: "Phoenix, AZ" },
+  { name: "Grace J.", city: "Nashville, TN" },
+  { name: "Owen F.", city: "Philadelphia, PA" },
+  { name: "Zoe A.", city: "Raleigh, NC" },
+  { name: "Henry K.", city: "Columbus, OH" },
+  { name: "Nora L.", city: "Charlotte, NC" },
+  { name: "Caleb S.", city: "Salt Lake City, UT" },
+  { name: "Elena R.", city: "London, UK" },
+  { name: "Julian T.", city: "Melbourne, AU" },
+  { name: "Ruby M.", city: "Madison, WI" },
 ];
 
 const ACTIONS = [
   { tag: "📖 Free 10-Pg Peek", verb: "opened the 10-page flipbook" },
   { tag: "📖 Free 10-Pg Peek", verb: "is reading the free sample" },
   { tag: "✨ Playbook Unlocked", verb: "grabbed the 5-ch. playbook" },
+  { tag: "🔖 Saved Checklist", verb: "bookmarked the setup checklist" },
+  { tag: "✨ Instant Download", verb: "unlocked the PDF + EPUB" },
 ];
 
 export function PlaybookUrgencyToast({ ebook }: { ebook?: ToastEbookConfig | null }) {
@@ -60,23 +78,27 @@ export function PlaybookUrgencyToast({ ebook }: { ebook?: ToastEbookConfig | nul
       // ignore
     }
 
-    const seed = Math.floor(Date.now() / 86400000);
+    const order = READERS.map((_, i) => i);
+    for (let i = order.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [order[i], order[j]] = [order[j], order[i]];
+    }
     let step = 0;
     let hideTimer: ReturnType<typeof setTimeout> | undefined;
     let cycleTimer: ReturnType<typeof setTimeout> | undefined;
 
     const showOnce = () => {
-      if (step >= 2) return;
-      setIdx(seed + step);
+      if (step >= 6) return;
+      setIdx(order[step % order.length]);
       step += 1;
       setVisible(true);
       hideTimer = setTimeout(() => {
         setVisible(false);
-        if (step < 2) cycleTimer = setTimeout(showOnce, 32000);
-      }, 5500);
+        if (step < 6) cycleTimer = setTimeout(showOnce, 12000);
+      }, 9000);
     };
 
-    const initialTimer = setTimeout(showOnce, 5000);
+    const initialTimer = setTimeout(showOnce, 4000);
     return () => {
       clearTimeout(initialTimer);
       if (hideTimer) clearTimeout(hideTimer);
