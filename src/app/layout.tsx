@@ -8,10 +8,42 @@ export const dynamic = "force-dynamic";
 
 export async function generateMetadata(): Promise<Metadata> {
   const { current, siteData } = await getTenantContext();
+  const title = `${siteData.brandName} — ${current.heroHeadline}`;
   return {
     metadataBase: new URL(current.url),
-    title: `${siteData.brandName} — ${current.heroHeadline}`,
+    title,
     description: siteData.tagline,
+    keywords: [
+      siteData.brandName,
+      siteData.niche,
+      `${siteData.niche} ideas`,
+      `best ${siteData.niche.toLowerCase()}`,
+      "Amazon curated finds",
+      "KinFinds",
+    ],
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+        "max-video-preview": -1,
+      },
+    },
+    openGraph: {
+      type: "website",
+      siteName: siteData.brandName,
+      url: current.url,
+      title,
+      description: siteData.tagline,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description: siteData.tagline,
+    },
     ...(current.pinterestVerify
       ? {
           verification: {
@@ -38,8 +70,25 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       "@type": "ListItem",
       position: idx + 1,
       name: p.title,
-      url: `/products/${p.slug || p.asin}`,
+      url: `${current.url}/products/${p.slug || p.asin}`,
     })),
+  };
+
+  const websiteJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: siteData.brandName,
+    url: current.url,
+    description: siteData.tagline,
+    publisher: {
+      "@type": "Organization",
+      name: siteData.brandName,
+      url: current.url,
+      sameAs: [
+        "https://kinfinds.com",
+        ...(siteData.pinterestUrl ? [siteData.pinterestUrl] : []),
+      ],
+    },
   };
 
   return (
@@ -59,6 +108,10 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListJsonLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
         />
         <NicheProvider value={tenant}>
           {children}

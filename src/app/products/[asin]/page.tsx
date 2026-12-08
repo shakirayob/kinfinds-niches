@@ -78,6 +78,12 @@ export async function generateMetadata({
         ? [{ url: ogImg, alt: product.aiImageAlt || product.title }]
         : [],
     },
+    twitter: {
+      card: "summary_large_image",
+      title: product.title,
+      description: desc.slice(0, 155),
+      images: ogImg ? [ogImg] : [],
+    },
   };
 }
 
@@ -108,8 +114,36 @@ export default async function ProductSeoPage({
       ? `${current.url}${product.aiImages![0]}`
       : product.image,
     brand: product.brand ? { "@type": "Brand", name: product.brand } : undefined,
+    category: product.category,
     description: product.reviewSummary || product.features.join(" "),
     sku: product.asin,
+    ...(product.rating && product.reviewCount
+      ? {
+          aggregateRating: {
+            "@type": "AggregateRating",
+            ratingValue: product.rating,
+            reviewCount: product.reviewCount,
+            bestRating: 5,
+          },
+        }
+      : {}),
+  };
+
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${current.url}/` },
+      ...(product.category
+        ? [{ "@type": "ListItem", position: 2, name: product.category, item: `${current.url}/` }]
+        : []),
+      {
+        "@type": "ListItem",
+        position: product.category ? 3 : 2,
+        name: shortTitle,
+        item: `${current.url}/products/${product.slug || product.asin}`,
+      },
+    ],
   };
 
   const faqJsonLd =
@@ -133,6 +167,10 @@ export default async function ProductSeoPage({
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       {faqJsonLd && (
         <script

@@ -59,6 +59,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       authors: [guide.author],
       images: [ogImg],
     },
+    twitter: {
+      card: "summary_large_image",
+      title: guide.title,
+      description: guide.excerpt,
+      images: [ogImg],
+    },
   };
 }
 
@@ -77,12 +83,22 @@ export default async function GuideDetailPage({ params }: PageProps) {
     .map((asin) => productByAsin.get(asin))
     .filter((p): p is NicheProduct => Boolean(p));
 
+  const heroImgAbs = guide.heroImage.startsWith("http")
+    ? guide.heroImage
+    : `${current.url}${guide.heroImage}`;
+
   const articleJsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: guide.title,
     description: guide.excerpt,
-    image: `${current.url}${guide.heroImage}`,
+    image: heroImgAbs,
+    datePublished: "2026-12-01T00:00:00Z",
+    dateModified: "2026-12-08T00:00:00Z",
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": `${current.url}/guides/${guide.slug}`,
+    },
     author: {
       "@type": "Organization",
       name: guide.author,
@@ -90,8 +106,32 @@ export default async function GuideDetailPage({ params }: PageProps) {
     publisher: {
       "@type": "Organization",
       name: siteData.brandName,
+      url: current.url,
     },
   };
+
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${current.url}/` },
+      { "@type": "ListItem", position: 2, name: "Guides", item: `${current.url}/guides` },
+      { "@type": "ListItem", position: 3, name: guide.title, item: `${current.url}/guides/${guide.slug}` },
+    ],
+  };
+
+  const faqJsonLd =
+    guide.faqs && guide.faqs.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: guide.faqs.map((f) => ({
+            "@type": "Question",
+            name: f.q,
+            acceptedAnswer: { "@type": "Answer", text: f.a },
+          })),
+        }
+      : null;
 
   return (
     <div style={{ backgroundColor: pageBg }} className="min-h-screen flex flex-col text-stone-900">
@@ -99,6 +139,16 @@ export default async function GuideDetailPage({ params }: PageProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      {faqJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
+      )}
 
       <SiteHeader active="guides" />
 
