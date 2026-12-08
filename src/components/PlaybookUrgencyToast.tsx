@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 import { X } from "lucide-react";
 import { useNiche } from "@/components/NicheContext";
 
@@ -47,6 +48,8 @@ const ACTIONS = [
 ];
 
 export function PlaybookUrgencyToast({ ebook }: { ebook?: ToastEbookConfig | null }) {
+  const pathname = usePathname();
+  const isProductPage = pathname?.startsWith("/products/");
   const [visible, setVisible] = useState(false);
   const [dismissed, setDismissed] = useState(false);
   const [inSafeScrollZone, setInSafeScrollZone] = useState(false);
@@ -128,7 +131,7 @@ export function PlaybookUrgencyToast({ ebook }: { ebook?: ToastEbookConfig | nul
       role="status"
       aria-live="polite"
       style={{ borderColor: softBorder }}
-      className="fixed bottom-4 left-4 right-16 sm:right-auto sm:max-w-[310px] z-30 bg-white/95 backdrop-blur-md text-stone-900 border-2 rounded-2xl shadow-xl transition"
+      className={`fixed ${isProductPage ? "bottom-20 sm:bottom-4" : "bottom-4"} left-4 right-16 sm:right-auto sm:max-w-[310px] z-30 bg-white/95 backdrop-blur-md text-stone-900 border-2 rounded-2xl shadow-xl transition`}
     >
       <a
         href={ebook.gumroadUrl}
