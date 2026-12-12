@@ -199,7 +199,7 @@ export default function ProductDirectoryGrid({
 
                 <div className="flex items-center justify-between pt-2 border-t border-stone-100">
                   <span className="text-[10px] sm:text-xs font-semibold text-stone-400">
-                    Honest Review
+                    Product Guide
                   </span>
                   <span
                     style={{ color: accent }}

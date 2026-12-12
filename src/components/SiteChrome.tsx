@@ -385,7 +385,7 @@ export function SiteFooter({ extraBottomPad = false }: { extraBottomPad?: boolea
         <div className="pt-6 border-t border-stone-200/80 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-stone-500 text-center sm:text-left">
           <p>© {new Date().getFullYear()} {siteData.brandName}</p>
           <p className="max-w-md sm:text-right">
-            Disclosure: As an Amazon Associate, we earn from qualifying purchases made through links on this site (#ad).
+            As an Amazon Associate I earn from qualifying purchases. (#ad)
           </p>
         </div>
       </div>

@@ -427,11 +427,11 @@ export default async function GuideDetailPage({ params }: PageProps) {
                           style={{ color: accent }}
                           className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-extrabold hover:underline px-2 py-2"
                         >
-                          Read Full Review <ArrowRight className="w-3.5 h-3.5" />
+                          Read Product Guide <ArrowRight className="w-3.5 h-3.5" />
                         </Link>
                       </div>
                       <p className="text-[11px] text-stone-400">
-                        We earn a commission if you make a purchase, at no additional cost to you (#ad).
+                        As an Amazon Associate I earn from qualifying purchases. (#ad)
                       </p>
                     </div>
                   </div>
@@ -534,7 +534,7 @@ export default async function GuideDetailPage({ params }: PageProps) {
                               style={{ backgroundColor: softBg, color: softText }}
                               className="text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full"
                             >
-                              {product.badge || "Verified Favorite"}
+                              {product.badge || "Researched Pick"}
                             </span>
                             <span className="text-xs text-stone-500 font-medium">
                               {product.brand}
@@ -570,11 +570,11 @@ export default async function GuideDetailPage({ params }: PageProps) {
                               style={{ color: accent }}
                               className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-extrabold hover:underline px-2 py-2"
                             >
-                              Read Full Review <ArrowRight className="w-3.5 h-3.5" />
+                              Read Product Guide <ArrowRight className="w-3.5 h-3.5" />
                             </Link>
                           </div>
                           <p className="text-[11px] text-stone-400">
-                            We earn a commission if you make a purchase, at no additional cost to you (#ad).
+                            As an Amazon Associate I earn from qualifying purchases. (#ad)
                           </p>
                         </div>
                       </div>

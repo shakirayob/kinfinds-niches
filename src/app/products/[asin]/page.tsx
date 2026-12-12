@@ -24,6 +24,9 @@ export const dynamic = "force-dynamic";
 
 type ProductRecord = NicheProduct & {
   heroBullets?: string[];
+  pros?: string[];
+  cons?: string[];
+  dimensions?: string;
   rating?: number;
   reviewCount?: number;
   boughtPastMonth?: string;
@@ -62,7 +65,7 @@ export async function generateMetadata({
     : product.image;
 
   return {
-    title: `${product.title} — Honest Review & Buyer Highlights | ${siteData.brandName}`,
+    title: `${product.title} — Research-Based Product Guide | ${siteData.brandName}`,
     description: desc.slice(0, 155),
     alternates: {
       canonical: `${baseUrl}/products/${canonicalSlug}`,
@@ -194,8 +197,7 @@ export default async function ProductSeoPage({
                   {current.emoji} {product.badge || "Curated Pick"}
                 </span>
                 <span className="inline-flex items-center gap-1 bg-stone-100 text-stone-800 px-3 py-1 rounded-full">
-                  <Star className="w-3.5 h-3.5 fill-amber-500 text-amber-500" />
-                  Buyer Favorite
+                  Research-Based Product Guide
                 </span>
                 {product.primeEligible && (
                   <span className="inline-flex items-center gap-1 bg-emerald-50 text-emerald-800 px-3 py-1 rounded-full">
@@ -241,7 +243,7 @@ export default async function ProductSeoPage({
                 <ExternalLink className="w-4 h-4" />
               </a>
               <p className="text-[11px] text-stone-500 text-center">
-                Check live stock, coupons &amp; Prime delivery · #ad As an Amazon Associate we earn from qualifying purchases.
+                #ad · As an Amazon Associate I earn from qualifying purchases.
               </p>
             </div>
           </div>
@@ -321,52 +323,98 @@ export default async function ProductSeoPage({
           />
         )}
 
-        {product.buyerHighlights && product.buyerHighlights.length > 0 && (
-          <section className="space-y-5">
-            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
-              <div>
-                <h2 className="font-editorial font-bold text-2xl text-stone-900 tracking-tight">
-                  What {current.audiencePlural} Highlight
-                </h2>
-                <p className="text-sm text-stone-600 mt-0.5">
-                  Recurring praise from verified {siteData.niche.toLowerCase()} buyers on Amazon.
+                {/* 7-Part Research-Based Product Breakdown */}
+        <section className="bg-white border border-stone-200/90 rounded-3xl p-6 sm:p-9 shadow-2xs space-y-6">
+          <div className="space-y-1">
+            <span style={{ color: accent }} className="text-xs font-extrabold uppercase tracking-wider">
+              Research-Based Product Guide
+            </span>
+            <h2 className="font-editorial font-bold text-2xl text-stone-900 tracking-tight">
+              Product Specifications &amp; Buyer Decision Breakdown
+            </h2>
+            <p className="text-sm text-stone-600">
+              Compiled from manufacturer specifications and product design details to help you evaluate fit before visiting Amazon.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="md:col-span-2 bg-stone-50 border border-stone-200 rounded-2xl p-5 space-y-2">
+              <h3 className="text-xs font-extrabold uppercase tracking-wider text-stone-500">
+                Product Overview
+              </h3>
+              <p className="text-sm text-stone-800 leading-relaxed">
+                {product.reviewSummary || product.features[0]}
+              </p>
+            </div>
+            <div className="space-y-4">
+              <div className="bg-stone-50 border border-stone-200 rounded-2xl p-4 space-y-1.5">
+                <h3 className="text-xs font-extrabold uppercase tracking-wider text-stone-500">
+                  Dimensions &amp; Size
+                </h3>
+                <p className="text-sm font-semibold text-stone-900 leading-snug">
+                  {product.dimensions || "Refer to the Amazon listing for exact unit dimensions."}
+                </p>
+              </div>
+              <div
+                style={{ backgroundColor: softBg, borderColor: softBorder }}
+                className="border rounded-2xl p-4 space-y-1.5"
+              >
+                <h3 style={{ color: softText }} className="text-xs font-extrabold uppercase tracking-wider">
+                  Best For
+                </h3>
+                <p className="text-sm font-semibold text-stone-900 leading-snug">
+                  {product.bestFor || `Everyday ${product.category || siteData.niche} setups`}
                 </p>
               </div>
             </div>
+          </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
-              {product.buyerHighlights.map((item, idx) => (
-                <div
-                  key={idx}
-                  className="bg-white border border-stone-200/90 rounded-2xl p-5 sm:p-6 shadow-2xs flex flex-col justify-between space-y-4"
-                >
-                  <div className="space-y-3">
-                    <div className="flex items-center justify-between">
-                      <div className="flex items-center gap-0.5">
-                        {Array.from({ length: item.stars }).map((_, s) => (
-                          <Star
-                            key={s}
-                            className="w-3.5 h-3.5 fill-amber-500 text-amber-500"
-                          />
-                        ))}
-                      </div>
-                      <Quote className="w-4 h-4 text-stone-300" />
-                    </div>
-                    <p className="text-sm text-stone-700 leading-relaxed">
-                      &ldquo;{item.quote}&rdquo;
-                    </p>
-                  </div>
-                  <p
-                    style={{ color: accent }}
-                    className="text-[11px] font-extrabold uppercase tracking-wider pt-2 border-t border-stone-100"
-                  >
-                    {item.tag}
-                  </p>
-                </div>
+          <div className="bg-stone-50/70 border border-stone-200 rounded-2xl p-5 sm:p-6 space-y-3">
+            <h3 className="text-xs font-extrabold uppercase tracking-wider text-stone-500">
+              Key Features (Manufacturer Specs)
+            </h3>
+            <ul className="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+              {product.features.map((feat, idx) => (
+                <li key={idx} className="flex items-start gap-2.5 text-sm text-stone-700 leading-relaxed">
+                  <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5" style={{ color: accent }} />
+                  <span>{feat}</span>
+                </li>
               ))}
+            </ul>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="bg-emerald-50/50 border border-emerald-200 rounded-2xl p-5 space-y-3">
+              <h3 className="text-xs font-extrabold uppercase tracking-wider text-emerald-800">
+                Pros
+              </h3>
+              <ul className="space-y-2">
+                {(product.pros || product.features.slice(0, 3)).map((pro, idx) => (
+                  <li key={idx} className="flex items-start gap-2 text-sm text-stone-800 leading-relaxed">
+                    <Check className="w-4 h-4 text-emerald-700 shrink-0 mt-0.5" />
+                    <span>{pro}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
-          </section>
-        )}
+
+            <div className="bg-rose-50/50 border border-rose-200 rounded-2xl p-5 space-y-3">
+              <h3 className="text-xs font-extrabold uppercase tracking-wider text-rose-800">
+                Cons &amp; Considerations
+              </h3>
+              <ul className="space-y-2">
+                {(product.cons || [
+                  "Verify exact dimensions against your available home space before ordering.",
+                ]).map((con, idx) => (
+                  <li key={idx} className="flex items-start gap-2 text-sm text-stone-800 leading-relaxed">
+                    <X className="w-4 h-4 text-rose-600 shrink-0 mt-0.5" />
+                    <span>{con}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </section>
 
         {product.faqs && product.faqs.length > 0 && (
           <FaqAccordion faqs={product.faqs} />
@@ -378,13 +426,13 @@ export default async function ProductSeoPage({
           className="border-2 rounded-3xl p-7 sm:p-11 text-center space-y-4"
         >
           <p style={{ color: softText }} className="text-xs font-extrabold uppercase tracking-widest">
-            {current.emoji} {product.badge || "VERIFIED PICK"} · LIVE AMAZON LISTING
+            {current.emoji} {product.badge || "RESEARCH-BASED GUIDE"} · AMAZON PRODUCT PAGE
           </p>
           <h2 className="font-editorial font-bold text-2xl sm:text-3xl text-stone-900 max-w-xl mx-auto">
-            Ready to try {shortTitle}?
+            Ready to compare {shortTitle}?
           </h2>
           <p className="text-sm sm:text-base text-stone-600 max-w-lg mx-auto">
-            Check live pricing, Prime shipping dates, and size/color options directly on Amazon.
+            Check current pricing, availability, and size/color options directly on Amazon.
           </p>
           <div className="pt-1">
             <a
@@ -400,7 +448,7 @@ export default async function ProductSeoPage({
           </div>
           <p className="text-[11px] text-stone-500">
             <ShieldCheck className="w-3.5 h-3.5 inline mr-1 -mt-0.5" style={{ color: accent }} />
-            #ad · As an Amazon Associate we earn from qualifying purchases.
+            #ad · As an Amazon Associate I earn from qualifying purchases.
           </p>
         </section>
 

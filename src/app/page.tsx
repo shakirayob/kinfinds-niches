@@ -11,7 +11,7 @@ export const dynamic = "force-dynamic";
 export async function generateMetadata(): Promise<Metadata> {
   const { current, siteData } = await getTenantContext();
   return {
-    title: `${siteData.brandName} — ${siteData.niche} Reviews & Setup Guides`,
+    title: `${siteData.brandName} — ${siteData.niche} Product Guides & Setup Tips`,
     description: siteData.tagline,
     alternates: {
       canonical: `${current.url}/`,
@@ -144,7 +144,7 @@ export default async function HomePage() {
                   className="inline-flex items-center gap-1 text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full"
                 >
                   <Star className="w-3 h-3 fill-current" />
-                  Editor&apos;s #1 Pick
+                  Featured Product Guide
                 </span>
                 <h2 className="font-editorial font-bold text-stone-900 text-base sm:text-lg leading-snug line-clamp-2 group-hover:underline">
                   {featured.title.split(/[|,(]/)[0].trim()}
@@ -153,7 +153,7 @@ export default async function HomePage() {
                   style={{ color: accent }}
                   className="inline-flex items-center gap-1 text-xs font-extrabold"
                 >
-                  Read Honest Review <ArrowRight className="w-3.5 h-3.5" />
+                  Read Product Guide <ArrowRight className="w-3.5 h-3.5" />
                 </span>
               </div>
             </Link>
@@ -170,7 +170,7 @@ export default async function HomePage() {
                 <span>Reader Favorites by Category</span>
               </h2>
               <span className="text-[11px] font-semibold text-stone-400 whitespace-nowrap">
-                Verified Picks · #ad
+                Research-Based Guides · #ad
               </span>
             </div>
 

@@ -63,7 +63,7 @@ export default async function AboutPage() {
             <li className="flex items-start gap-2.5">
               <CheckCircle2 className="w-5 h-5 shrink-0 mt-0.5" style={{ color: accent }} />
               <span>
-                <strong>Transparent Reader Support:</strong> As an Amazon Associate, we earn from qualifying purchases (#ad) at zero extra cost to readers.
+                <strong>Transparent Reader Support:</strong> As an Amazon Associate I earn from qualifying purchases. (#ad)
               </span>
             </li>
           </ul>
