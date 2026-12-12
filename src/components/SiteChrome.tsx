@@ -45,7 +45,7 @@ export function SiteHeader({ active = "catalog", productAffiliateUrl }: SiteHead
 
           <Link href="/" className="inline-flex items-center gap-2 min-w-0 group">
             <img
-              src="/images/brand-icon.png"
+              src={`/images/logos/${current.slug}.png`}
               alt={`${siteData.brandName} logo`}
               style={{ borderColor: softBorder }}
               className="w-7 h-7 sm:w-8 sm:h-8 rounded-xl object-cover border shrink-0 shadow-2xs"
@@ -268,7 +268,7 @@ export function SiteFooter({ extraBottomPad = false }: { extraBottomPad?: boolea
           <div className="md:col-span-5 space-y-3">
             <Link href="/" className="inline-flex items-center gap-2.5">
               <img
-                src="/images/brand-icon.png"
+                src={`/images/logos/${current.slug}.png`}
                 alt={`${siteData.brandName} logo`}
                 style={{ borderColor: softBorder }}
                 className="w-8 h-8 rounded-xl object-cover border"

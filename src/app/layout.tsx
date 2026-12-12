@@ -13,6 +13,10 @@ export async function generateMetadata(): Promise<Metadata> {
     metadataBase: new URL(current.url),
     title,
     description: siteData.tagline,
+    icons: {
+      icon: `/images/logos/${current.slug}.png`,
+      apple: `/images/logos/${current.slug}.png`,
+    },
     keywords: [
       siteData.brandName,
       siteData.niche,
