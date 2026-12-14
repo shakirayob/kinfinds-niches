@@ -48,15 +48,6 @@ export async function generateMetadata(): Promise<Metadata> {
       title,
       description: siteData.tagline,
     },
-    ...(current.pinterestVerify
-      ? {
-          verification: {
-            other: {
-              "p:domain_verify": current.pinterestVerify,
-            },
-          },
-        }
-      : {}),
   };
 }
 
@@ -98,6 +89,9 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   return (
     <html lang="en">
       <head>
+        {current.pinterestVerify && (
+          <meta name="p:domain_verify" content={current.pinterestVerify} />
+        )}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
